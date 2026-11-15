@@ -26,7 +26,6 @@
 | [Bloomie](https://ki-obostha-shundori.netlify.app/) | Online shop for 100% cotton muslin baby products (bibs, urine mats, quilts, swaddles) with delivery across Bangladesh, plus an order/invoice app |
 | [Password Manager](https://github.com/sayeedrijvi21/Password-Manager-by-PyCharm) | Password manager built in PyCharm |
 | AI Music Production Hub | AI-focused music production project |
-| Clothing brand | Own clothing brand, made in Bangladesh for the Australian market |
 
 ## 🏆 Highlights
 
