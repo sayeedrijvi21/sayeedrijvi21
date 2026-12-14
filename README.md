@@ -22,6 +22,7 @@
 
 | Project | What it does |
 |---|---|
+| [MedSalesBD](https://medsales-bd.vercel.app) | A full-stack web app built for **MK Pharma** (Sylhet, Bangladesh) as my Master of ICT capstone at CIM, Darwin. It replaces paper memos with one system for counter sales, sales reps who carry stock on credit, client credit limits and approvals, batch and expiry tracking, purchases, payroll and 12 printable reports. |
 | [LaughByte](https://laughbyte-app.vercel.app) | Stand-up comedy ticketing platform for Bangladesh: audiences book shows and open mics and get phone QR tickets; organisers sell tickets, issue guest passes, check guests in and score open mics |
 | [Bloomie](https://ki-obostha-shundori.netlify.app/) | Online shop for 100% cotton muslin baby products (bibs, urine mats, quilts, swaddles) with delivery across Bangladesh, plus an order/invoice app |
 | [Password Manager](https://github.com/sayeedrijvi21/Password-Manager-by-PyCharm) | Password manager built in PyCharm |
